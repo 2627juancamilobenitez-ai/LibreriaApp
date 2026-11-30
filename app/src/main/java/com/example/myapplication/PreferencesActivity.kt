@@ -11,6 +11,7 @@ class PreferencesActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+        setContentView(R.layout.activity_preferences)
         val root = findViewById<View>(R.id.preferences)
         val left = root.paddingLeft
         val top = root.paddingTop

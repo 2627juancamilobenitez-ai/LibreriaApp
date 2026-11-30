@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">Libreria</string>
     <string name="login_title">Iniciar Sesión</string>
     <string name="email_hint">Correo Electrónico</string>
     <string name="password_hint">Contraseña</string>
@@ -12,7 +12,7 @@
     <string name="repeat_password">Repetir contraseña</string>
     <string name="with_an_account">¿Ya tienes cuenta? Inicia sesión</string>
     <string name="register">Registrarme</string>
-    <string name="skip_button">Saltar</string>º
+    <string name="skip_button">Saltar</string>
     <string name="help_icon_description">Icono de libros</string>
     <string name="help_title">Busca tu próximo libro</string>
     <string name="help_text">Compra vende y consulta stock desde el móvil</string>
@@ -25,7 +25,13 @@
     <string name="font_normal">Normal</string>
     <string name="font_large">Grande</string>
     <string name="language">Idioma</string>
-    <string-array name="languages">Català, Castellano, English</string-array>
+
+    <string-array name="languages">
+        <item>Català</item>
+        <item> Castellano </item>
+        <item> English </item>
+    </string-array>
+
     <string name="language_default">Català</string>
     <string name="catalog_title">Catálogo</string>
     <string name="search_hint">Buscar por título o autor</string>
@@ -45,7 +51,10 @@
     <string name="book_stock_hint">Stock</string>
     <string name="book_status_hint">Estado</string>
     <string name="book_status_default">Disponible</string>
-    <string-array name="book_statuses">Disponible, Vendido</string-array>
+    <string-array name="book_statuses">
+        <item> Disponible </item>
+        <item> Vendido </item>
+    </string-array>
     <string name="save_button">Guardar</string>
     <string name="delete_button">Eliminar</string>
     <string name="home_title">Librería</string>
