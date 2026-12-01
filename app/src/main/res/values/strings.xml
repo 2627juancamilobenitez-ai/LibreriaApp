@@ -46,7 +46,7 @@
     <string name="add_book">Añadir libro</string>
     <string name="edit_book_title">Editar libro</string>
     <string name="book_title_hint">Título</string>
-    <string name= "book_author_hint"> Autor </string>
+    <string name="book_author_hint"> Autor </string>
     <string name="book_price_hint"> Precio</string>
     <string name="book_stock_hint">Stock</string>
     <string name="book_status_hint">Estado</string>
@@ -64,5 +64,10 @@
     <string name="go_catalog">Catálogo</string>
     <string name="go_edit">Editar Libro</string>
     <string name="go_settings">Ajustes</string>
+    <string name="menu_icon_description">Icono del Menú </string>
+    <string name="Admin_title">Administrador</string>
+    <string name="account_icon_description">Icono de perfil</string>
+    <string name="Locate_title">Localizar Libro</string>
+    <string name="book_place_and_stock">Ubicación y stock</string>
 
 </resources>
