@@ -70,4 +70,16 @@
     <string name="Locate_title">Localizar Libro</string>
     <string name="book_place_and_stock">Ubicación y stock</string>
 
+    <string name="book_author_sample">Autor</string>
+    <string name="book_stock_sample_u"> Stock: 9 unidades</string>
+    <string name="book_location_sample"> Pasillo 2 - Estante 4</string>
+    <string name="schedule_sample"> Horarios </string>
+    <string name="to_fridays"> Lunes a viernes</string>
+    <string name="to_fridays_time"> 09:00 - 20:00</string>
+    <string name="to_saturdays"> Sábado </string>
+    <string name="to_saturdays_Time"> 10:00 - 14:00</string>
+    <string name="to_sundays"> Domingo</string>
+    <string name="to_sundays_time"> Cerrado </string>
+    <string name="create_user"> Crear usuario </string>
+
 </resources>
