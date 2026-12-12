@@ -81,5 +81,15 @@
     <string name="to_sundays"> Domingo</string>
     <string name="to_sundays_time"> Cerrado </string>
     <string name="create_user"> Crear usuario </string>
+    <string name="buy_and_sell"> Compra y Venta</string>
+    <string name="buy"> Comprar</string>
+    <string name="sell"> Vender </string>
+    <string name="search_book_hint"> Buscar Libro</string>
+    <string name="book_price"> Precio: 12€</string>
+    <string name="book_quantity"> Cantidad </string>
+
+    <string name="default_quantity" translatable="false">1</string>
+    <string name="quantity_total"> Total: 0,00€ </string>
+    <string name="confirm_button"> Confirmar operación</string>
 
 </resources>

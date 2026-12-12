@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp"
+    android:gravity="center_vertical">
+
+    <ImageView
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:src="@drawable/ic_book_cover"
+        android:contentDescription="@string/book_cover_description"
+        android:layout_marginEnd="12sp"/>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_weight="1"
+        >
+
+        <TextView
+            android:id="@+id/transactionBookTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/book_title_sample"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/text"/>
+
+        <TextView
+            android:id="@+id/transactionBookAuthor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/book_author_sample"
+            android:textSize="14sp"
+            android:textColor="@color/text"/>
+
+        <TextView
+            android:id="@+id/transactionBookPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/book_price"
+            android:textSize="16sp"
+            android:textColor="@color/text"/>
+
+    </LinearLayout>
+
+    <RadioButton
+        android:id="@+id/selectBookButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
