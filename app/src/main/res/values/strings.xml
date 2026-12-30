@@ -92,4 +92,12 @@
     <string name="quantity_total"> Total: 0,00€ </string>
     <string name="confirm_button"> Confirmar operación</string>
 
+    <string name="history_title"> Historial </string>
+    <string name="history_all_button"> Todas </string>
+    <string name="history_buy_button"> Compras </string>
+    <string name="history_sell_button"> Ventas </string>
+    <string name="history_operation_sample"> Compra 3 · unidades </string>
+    <string name="history_date_sample"> 01/01/2027</string>
+    <string name="history_price_sample"> 36,00 € </string>
+
 </resources>
